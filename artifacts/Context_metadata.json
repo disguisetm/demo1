@@ -1,0 +1,46 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"details": "Provides information about the current execution context, including the sender of the transaction and its data. While these are generally available via msg.sender and msg.data, they should not be accessed in such a direct manner, since when dealing with meta-transactions the account sending and paying for execution may not be the actual sender (as far as an application is concerned). This contract is only required for intermediate, library-like contracts.",
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/FundTokenERC20_flattened.sol": "Context"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/FundTokenERC20_flattened.sol": {
+			"keccak256": "0x057ff3cc79fee0ec0e356a8be54326c025a1fb9b180f170bf6266b38688f5005",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://8c72a9455c99e7fe86ddb8b70a3dbfd715134a8619b5a8f34be12a3d71c3fda7",
+				"dweb:/ipfs/QmVwTBe3jLwhs3U5uZ5DqTTbmBigUY9uNE5EN5mbindTbf"
+			]
+		}
+	},
+	"version": 1
+}
